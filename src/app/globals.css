@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* AEGIS Color Tokens — Refined Deep Navy Concept */
+  --color-aegis-bg: #060a13;
+  --color-aegis-surface: #0a1120;
+  --color-aegis-surface-2: #0f192d;
+  --color-aegis-surface-3: #15223c;
+  --color-aegis-border: #182846;
+  --color-aegis-border-bright: #243c68;
+
+  /* Accent Colors matching Reference */
+  --color-aegis-primary: #1d64ec;
+  --color-aegis-primary-hover: #2b72fb;
+  --color-aegis-cyan: #00d4ff;
+  --color-aegis-violet: #6366f1;
+  --color-aegis-crimson: #ef4444;
+  --color-aegis-amber: #f59e0b;
+  --color-aegis-success: #10b981;
+
+  /* Legacy aliases */
+  --color-aegis-teal: #00d4ff;
+  --color-aegis-teal-dim: rgba(0, 212, 255, 0.12);
+
+  /* Text Colors */
+  --color-aegis-text: #f1f5f9;
+  --color-aegis-text-secondary: #94a3b8;
+  --color-aegis-text-dim: #64748b;
+
+  /* Fonts */
+  --font-sans: "Plus Jakarta Sans", "Space Grotesk", system-ui, sans-serif;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom Base & Utility Classes */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #060a13;
+  color: #f1f5f9;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Glass & Card Styles */
+.aegis-card {
+  background: #0a1120;
+  border: 1px solid #182846;
+  border-radius: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.aegis-card:hover {
+  border-color: #243c68;
+}
+
+.aegis-card-glass {
+  background: rgba(10, 17, 32, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid #182846;
+  border-radius: 1rem;
+}
+
+/* Buttons */
+.aegis-btn-primary {
+  background-color: #1d64ec;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.625rem 1.5rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 0 20px rgba(29, 100, 236, 0.35);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.aegis-btn-primary:hover {
+  background-color: #2b72fb;
+  box-shadow: 0 0 25px rgba(29, 100, 236, 0.55);
+}
+
+.aegis-btn-outline {
+  background-color: #0a1120;
+  border: 1px solid #182846;
+  color: #f1f5f9;
+  font-weight: 500;
+  border-radius: 9999px;
+  padding: 0.625rem 1.5rem;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.aegis-btn-outline:hover {
+  border-color: #243c68;
+  background-color: #0f192d;
+}
+
+/* Badges matching reference */
+.badge-critical {
+  background-color: #ef4444;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.2rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+.badge-high {
+  background-color: #f97316;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.2rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+.badge-medium {
+  background-color: #f59e0b;
+  color: #060a13;
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.2rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+.badge-low {
+  background-color: #10b981;
+  color: #060a13;
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.2rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #060a13;
+}
+::-webkit-scrollbar-thumb {
+  background: #182846;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #243c68;
+}
