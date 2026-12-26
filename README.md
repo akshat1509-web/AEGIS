@@ -1,193 +1,280 @@
+
 # AEGIS — The Autonomous Digital Immune System
 
-<div align="center">
+### Understand Your Digital Exposure. Visualize Threats. Strengthen Your Security.
 
+[![Live Application](https://img.shields.io/badge/Live%20Application-AEGIS-8B5CF6?style=for-the-badge)](https://aegis-beryl-beta.vercel.app/)
+
+## Overview
+
+AEGIS is a cybersecurity intelligence dashboard designed around the concept of an autonomous digital immune system.
+
+Modern digital environments consist of interconnected devices, accounts, identities, cloud services, and online assets. Understanding how these components relate to one another is essential for identifying potential security weaknesses.
+
+AEGIS explores a unified approach to digital security by representing an organization's digital environment through a Digital Twin, visualizing potential attack surfaces, presenting threat intelligence, and organizing security findings into actionable remediation guidance.
+
+The platform brings multiple defensive cybersecurity concepts together through a centralized interface.
+
+**Core concept:**
+
+Digital Twin → Attack Surface Discovery → Threat Analysis → Attack Simulation → Guided Remediation.
+
+## Live Application
+
+Explore the deployed application:
+
+**[AEGIS — The Autonomous Digital Immune System](https://aegis-beryl-beta.vercel.app/)**
+
+## The Problem
+
+Digital environments are becoming increasingly interconnected.
+
+Devices, online accounts, identities, cloud resources, and external services create complex relationships that can introduce security exposure.
+
+Traditional security interfaces often present findings across disconnected dashboards, making it difficult to understand the broader digital environment.
+
+Some common challenges include:
+
+- Limited visibility into interconnected digital assets.
+- Difficulty understanding potential attack surfaces.
+- Fragmented vulnerability and threat information.
+- Limited visualization of relationships between digital identities and assets.
+- Difficulty prioritizing security findings.
+- Lack of structured remediation guidance.
+
+AEGIS explores how a unified digital security intelligence interface can help make these relationships easier to understand.
+
+## Core Features
+
+### 1. Digital Twin
+
+The Digital Twin module provides a visual representation of a connected digital environment.
+
+It explores relationships between:
+
+- Devices.
+- Digital identities.
+- Online accounts.
+- Cloud resources.
+- Connected services.
+
+The dashboard presents these relationships through a visual environment designed to help users understand their digital exposure.
+
+### 2. Attack Surface Discovery
+
+Provides an interface for examining potential digital exposure across connected assets.
+
+The module includes:
+
+- Scan progress visualization.
+- Attack surface findings.
+- Asset-level security information.
+- Potential exposure indicators.
+- Security status summaries.
+
+The available implementation uses predefined findings and simulated scan interactions rather than establishing live external scanning.
+
+### 3. Threat Intelligence
+
+A centralized interface for presenting threat-related information and security findings.
+
+The module explores:
+
+- Threat indicators.
+- Vulnerability information.
+- Security severity.
+- Threat categorization.
+- Risk visibility.
+
+### 4. Vulnerability Management
+
+Organizes vulnerability-related information into a structured dashboard.
+
+The interface is designed to make security findings easier to review, categorize, and prioritize.
+
+### 5. Attack Simulation
+
+Provides an interface for exploring hypothetical attack scenarios and visualizing potential attack paths.
+
+This module demonstrates how relationships between digital assets can be represented during security analysis.
+
+The supplied implementation presents simulated interactions; it does not establish that real systems are being attacked or tested.
+
+### 6. Attack Replay
+
+The replay interface explores how a hypothetical attack scenario can be visualized as a sequence of events.
+
+It helps demonstrate the relationship between assets, security events, and potential exposure paths.
+
+### 7. Guided Remediation
+
+Provides security recommendations and a structured remediation interface.
+
+The module focuses on:
+
+- Identifying security concerns.
+- Presenting recommended actions.
+- Organizing remediation tasks.
+- Tracking checklist progress.
+
+The current implementation updates interface state and does not execute system-level security fixes.
+
+### 8. AI Security Copilot
+
+An assistant-style interface designed to make cybersecurity information easier to explore.
+
+It provides a conversational presentation for security-related guidance and analysis.
+
+The supplied implementation uses predefined or simulated interactions rather than establishing a live autonomous security agent.
+
+### 9. Cloneability & Social Engineering Risk
+
+Includes interfaces for examining digital impersonation and social-engineering-related risks.
+
+The objective is to help users understand how identity-related exposure can affect their broader digital security.
+
+### 10. Security Dashboard and Reporting
+
+A centralized dashboard brings together security indicators, findings, and module navigation.
+
+The application also includes reporting, onboarding, authentication, and settings interfaces.
+
+## How It Works
+
+AEGIS is organized around a defensive cybersecurity workflow:
+
+1. **Digital Environment Mapping** — Represent devices, identities, accounts, and connected services within a unified digital model.
+
+2. **Attack Surface Visualization** — Present potential exposure points and security findings.
+
+3. **Threat Analysis** — Organize vulnerability and threat-related information.
+
+4. **Attack Path Exploration** — Visualize hypothetical attack scenarios and relationships between digital assets.
+
+5. **Security Assessment** — Present risk-related information through a centralized dashboard.
+
+6. **Guided Remediation** — Organize recommended actions into a structured remediation interface.
+
+7. **Security Visibility** — Provide a consolidated view of the digital environment and its security posture.
+
+## System Workflow
+
+```mermaid
+flowchart TD
+    A["Digital Environment"] --> B["Digital Twin"]
+    B --> C["Asset & Identity Mapping"]
+    C --> D["Attack Surface Visualization"]
+    D --> E["Threat Intelligence"]
+    E --> F["Vulnerability Assessment"]
+    F --> G["Hypothetical Attack Simulation"]
+    G --> H["Security Analysis"]
+    H --> I["Guided Remediation"]
+    I --> J["Security Dashboard"]
 ```
-     █████╗ ███████╗ ██████╗ ██╗███████╗
-    ██╔══██╗██╔════╝██╔════╝ ██║██╔════╝
-    ███████║█████╗  ██║  ███╗██║███████╗
-    ██╔══██║██╔══╝  ██║   ██║██║╚════██║
-    ██║  ██║███████╗╚██████╔╝██║███████║
-    ╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝╚══════╝
+
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend Framework | Next.js |
+| UI Library | React |
+| Programming Language | TypeScript |
+| Styling | Tailwind CSS |
+| Visualization | Frontend visualization components |
+| Deployment | Vercel |
+
+The repository represents the available frontend implementation. Backend infrastructure, live threat-intelligence providers, external scanning services, and autonomous remediation integrations are not included in the supplied source export.
+
+## Project Structure
+
+```text
+AEGIS/
+│
+├── public/
+│
+├── src/
+│   ├── app/
+│   │   ├── attack-simulation/
+│   │   ├── attack-surface/
+│   │   ├── cloneability/
+│   │   ├── copilot/
+│   │   ├── dashboard/
+│   │   ├── login/
+│   │   ├── onboarding/
+│   │   ├── remediation/
+│   │   ├── reports/
+│   │   ├── threat-intelligence/
+│   │   ├── twin/
+│   │   ├── vulnerabilities/
+│   │   └── ...
+│   │
+│   ├── components/
+│   └── lib/
+│
+├── package.json
+├── package-lock.json
+├── next.config.ts
+├── tsconfig.json
+├── .gitignore
+└── README.md
 ```
 
-**Continuous Cybersecurity Digital Twin • Autonomous Risk Prioritization • Attack Pathway Simulation**
-
-[![Next.js](https://img.shields.io/badge/Next.js-16.2.9-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![License](https://img.shields.io/badge/License-MIT-00d4ff?style=for-the-badge)](LICENSE)
-
-*See the threats before they find you.*
-
-</div>
-
----
-
-## 🛡️ Overview
-
-**AEGIS** is an autonomous cybersecurity operating system and digital immune platform. Rather than acting as a simple vulnerability scanner or password checklist, AEGIS models an individual or organization's complete digital identity as a **living, relationship-based Digital Twin**. 
-
-By continuously correlating authorized credentials, exposed endpoints, SaaS accounts, domain records, and real-world threat telemetry, AEGIS discovers attack paths before cyber adversaries can exploit them.
-
----
-
-## ⚡ Core Philosophy: The Digital Immune System
-
-Traditional personal cybersecurity is fragmented into point solutions: an antivirus for disk files, a password manager for credentials, and separate breach alert emails.
-
-```
-USER ➔ DIGITAL ASSET MODEL ➔ SECURITY EVIDENCE ➔ RELATIONSHIP GRAPH ➔ ATTACK-PATH CONTEXT ➔ RISK PRIORITIZATION ➔ GUIDED REMEDIATION ➔ CONTINUOUS MONITORING
-```
-
-1. **Digital Body Model (The Twin)**: Represents devices, email addresses, SaaS accounts, developer repos, and credentials as an interconnected graph.
-2. **Threat Recognition (Immune Intelligence)**: Correlates live CVE advisories (NVD/CIRCL), credential disclosures (HIBP), and OSINT scans.
-3. **Attack-Path Context**: Predicts multi-stage attack chains (e.g., *Reconnaissance ➔ Leaked Credential ➔ SaaS Stuffing ➔ Lateral Movement*).
-4. **Immune Response (Remediation)**: Step-by-step verified playbooks designed to eliminate single points of compromise.
-5. **Continuous Surveillance**: Background telemetry tracking changes in public records and dark web indices.
-
----
-
-## 🖥️ Command Center Modules
-
-AEGIS features a unified command center matching intelligence-grade security consoles:
-
-| # | Module | Route | Purpose |
-|---|---|---|---|
-| 1 | **Initializing Splash** | `/` (init) | 520-particle vector shield canvas simulation with rotating HUD reticles |
-| 2 | **Landing & Telemetry** | `/` (home) | Hero showcase with real-time 3D cyber globe and live global threat feed |
-| 3 | **Authentication** | `/login` & `/signup` | Privacy-focused session onboarding with WebAuthn/passkey readiness |
-| 4 | **Main Command Dashboard** | `/dashboard` | Executive risk scoring, 30-day telemetry trend graph, and active exposure cards |
-| 5 | **Digital Twin Graph** | `/twin` | Radial identity graph connecting the central "You" node to devices, cloud, and email |
-| 6 | **Attack Surface Discovery** | `/attack-surface` | OSINT scanning engine mapping domains, open ports, exposed services, and leaked data |
-| 7 | **Detected Vulnerabilities** | `/vulnerabilities` | Severity-categorized finding matrix with confidence levels and source provenance |
-| 8 | **Attack Simulation Engine** | `/attack-simulation` | 5-stage attack path replay analyzing potential attacker lateral movements |
-| 9 | **Threat Intelligence Center**| `/threat-intelligence`| Live threat streams, CIRCL CVE vulnerability feeds, and IOC tracking |
-| 10 | **Remediation Engine** | `/remediation` | Actionable mitigation cards with guided modals to immediately reduce risk |
-| 11 | **AI Security Copilot** | `/copilot` | Grounded AI assistant that explains specific twin risks and recommends fixes |
-| 12 | **Security Reports** | `/reports` | Executive and technical security report generator with JSON and PDF export |
-
----
-
-## 🎨 Visual Identity & Design System
-
-AEGIS follows an **Iron Man HUD / Intelligence Agency Command Center** visual language:
-
-- **Deep Space Palette**: Deep navy `#060b18` background, elevated surfaces `#0c1426` and `#111d33`, with subtle 1px `#1e3a5f` borders.
-- **Electric Accent Colors**:
-  - `Electric Cyan` (`#00d4ff`): Primary action and healthy asset nodes
-  - `Critical Crimson` (`#ef4444`): High-severity vulnerabilities and compromised credentials
-  - `Warning Amber` (`#f59e0b`): Outdated software and weak configuration flags
-  - `Verified Emerald` (`#22c55e`): Remediated items and hardened services
-  - `Deep Violet` (`#6366f1`): Biometric analysis and identity analytics
-- **HUD Micro-Interactions**: Subtle radial scanning sweeps, vector particle shields, glowing graph edges, and monospace telemetry typography.
-
----
-
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
-- **Node.js**: `v18.18+` or `v20+`
-- **npm** or **pnpm**
+- Node.js
+- npm
 
-### Installation
-
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/Driven-Ansh/aegis.git
-   cd aegis
-   ```
-
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-
-3. **Run the local development server**:
-   ```bash
-   npm run dev
-   ```
-
-4. **Open in browser**:
-   Navigate to [http://localhost:3000](http://localhost:3000)
-
----
-
-## 📦 Production Build & Testing
-
-Verify TypeScript integrity and build for production:
+### 1. Clone the Repository
 
 ```bash
-# Type check with 0 errors
-npx tsc --noEmit
+git clone https://github.com/akshat1509-web/AEGIS.git
 
-# Production Next.js build
-npm run build
-
-# Start production server
-npm start
+cd AEGIS
 ```
 
----
+### 2. Install Dependencies
 
-## 🏗️ Architecture & Tech Stack
-
-```
-AEGIS Frontend (Next.js 16 App Router)
-├── /src/app
-│   ├── (public)
-│   │   ├── page.tsx               # Splash + Landing Page with 3D Cyber Globe
-│   │   ├── login/page.tsx         # Identity Authentication
-│   │   └── signup/page.tsx        # Registration
-│   ├── (auth)
-│   │   ├── dashboard/page.tsx     # Main Security Command Dashboard
-│   │   ├── twin/page.tsx          # Radial Digital Twin Graph
-│   │   ├── attack-surface/page.tsx# OSINT Attack Surface Discovery
-│   │   ├── vulnerabilities/page.tsx # Severity Vulnerability Matrix
-│   │   ├── attack-simulation/page.tsx # 5-Step Attack Chain Replay
-│   │   ├── threat-intelligence/page.tsx # Real-Time Threat Intelligence
-│   │   ├── remediation/page.tsx   # Actionable Guided Remediations
-│   │   ├── copilot/page.tsx       # AI Security Copilot Chat
-│   │   ├── reports/page.tsx       # Security Report Generation
-│   │   └── settings/page.tsx      # Privacy & API Integrations
-├── /src/components/layout
-│   ├── Sidebar.tsx                # Left Command Navigation
-│   ├── TopBar.tsx                 # Global Search & Notification Header
-│   └── DashboardShell.tsx         # Unified Authenticated Wrapper
-├── /src/lib
-│   ├── demo-data.ts               # Structured Telemetry Dataset
-│   ├── auth.ts                    # Session & User Profile State
-│   └── utils.ts                   # Formatting & Risk Scoring
-└── /src/app/globals.css           # Tailwind CSS v4 Theme Tokens
+```bash
+npm install
 ```
 
-### Technologies Used
+### 3. Start the Development Server
 
-- **Framework**: [Next.js 16](https://nextjs.org/) (Turbopack, App Router)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
-- **Motion & Physics**: [Framer Motion](https://www.framer.com/motion/), HTML5 Canvas 2D Force-Directed Simulation
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Data Visualizations**: Recharts, Custom Responsive SVG Graph Visualizers
+```bash
+npm run dev
+```
 
----
+### 4. Open the Application
 
-## 🔒 Security & Data Provenance
+Navigate to:
 
-AEGIS strictly upholds user privacy:
-- **No Fabricated Findings**: Every finding is attributable to a verifiable provenance source (e.g. Have I Been Pwned, SecurityTrails, CIRCL CVE feed, Google DNS-over-HTTPS).
-- **Zero-Knowledge Architecture**: Credentials are never sent unhashed; public records are matched locally where possible.
-- **Explicit User Consent**: Device fingerprinting and OSINT lookups require affirmative user consent during onboarding.
+```text
+http://localhost:3000
+```
 
----
+## Project Vision
 
-## 📄 License
+AEGIS explores a future where cybersecurity is approached as a continuously understandable and interconnected system rather than a collection of isolated security alerts.
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+By combining digital environment visualization, attack surface awareness, threat analysis, hypothetical attack simulation, and guided remediation, the platform aims to make defensive security intelligence more accessible and actionable.
 
----
+Its broader vision is to help individuals and organizations better understand their digital exposure and make informed security decisions.
 
-<div align="center">
-Built with precision for sovereign digital defense.
-</div>
+**The objective is not simply to detect threats. It is to understand the digital environment, recognize exposure, and strengthen its defenses.**
+
+## Security & Responsible Use
+
+AEGIS is positioned as a defensive cybersecurity project.
+
+Any real-world asset discovery, vulnerability scanning, or security testing should only be conducted on systems for which the operator has explicit authorization.
+
+The supplied implementation is primarily a frontend demonstration and should not be interpreted as a production security monitoring or autonomous protection system.
+
+## License
+
+Copyright © 2026 Akshat Kumar Taank. All rights reserved.
+
+No permission is granted to copy, modify, redistribute, or commercially use this source code without prior written consent.
+
